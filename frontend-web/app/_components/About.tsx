@@ -1,5 +1,5 @@
 import Image from "next/image";
-import headshot from "@/public/images/about/joey-headshot.png";
+import portrait from "@/public/images/hero/joey-hero.png";
 import podium from "@/public/images/about/powerlifting-podium.jpg";
 
 const FACTS = [
@@ -46,8 +46,8 @@ export function About() {
         <div className="mt-[clamp(0px,6vw,96px)] flex min-w-[240px] flex-[0_1_340px] flex-col gap-4">
           <div className="relative aspect-[4/5] overflow-hidden rounded-card border border-line bg-surface">
             <Image
-              src={headshot}
-              alt="Portrait of Joey Pang wearing glasses and a black bomber jacket"
+              src={portrait}
+              alt="Joey Pang smiling, in a black shirt"
               fill
               sizes="340px"
               className="object-cover object-[50%_30%]"

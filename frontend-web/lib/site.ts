@@ -1,10 +1,10 @@
 export const site = {
   name: "Joey Pang",
   url: "https://joeykarkitpang.co.uk",
-  title: "Joey Pang — Full-stack engineer, London",
+  title: "Joey Pang | Graduate Full-Stack Software Engineer, London",
   // 120–160 chars: the snippet Google and link previews show.
   description:
-    "Full-stack engineer in London. First Class CS graduate from Brunel, open to graduate roles. Case studies: WebSprint, MemoAI and SticksNBoulders.",
+    "Graduate full-stack software engineer in London, open to junior roles. First Class BSc Computer Science (Brunel). TypeScript, Next.js, Python, FastAPI, Docker.",
   motto: "Small, measured increments. I don't cut corners.",
   locale: "en_GB",
   email: "jkkpang@gmail.com",
